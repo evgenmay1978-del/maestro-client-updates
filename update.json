@@ -2,7 +2,7 @@
   "app": "Maestro Client",
   "package": "com.maestrovpn.client",
   "versionName": "4.12.0",
-  "versionCode": 999999,
+  "versionCode": 1000000,
   "apk": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
   "notes": "Первый релиз Maestro Client на базе Happ 4.12.0: свои ссылки, свой Telegram, без чужих сервисов."
 }
