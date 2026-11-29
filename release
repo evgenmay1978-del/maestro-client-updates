@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.5",
+  "data": "4.13.7",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.4: кнопка подключения — объёмная золотая монета с монограммой M (покачивание в покое, оборот при подключении, доводка после отключения, пульс при нажатии), палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений, чужой Firebase/Sentry вырезан.",
-  "filenum": 71124581,
+  "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений.",
+  "filenum": 71370341,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.5",
+      "version": "4.13.7",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.4: кнопка подключения — объёмная золотая монета с монограммой M (покачивание в покое, оборот при подключении, доводка после отключения, пульс при нажатии), палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений, чужой Firebase/Sentry вырезан."
+      "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений."
     },
     "stable": {
-      "version": "4.13.5",
+      "version": "4.13.7",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.4: кнопка подключения — объёмная золотая монета с монограммой M (покачивание в покое, оборот при подключении, доводка после отключения, пульс при нажатии), палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений, чужой Firebase/Sentry вырезан."
+      "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений."
     }
   }
 }
