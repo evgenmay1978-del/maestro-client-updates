@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.7",
+  "data": "4.13.8",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений.",
+  "details": "Maestro Client 4.13.8: монета — убран «размаз» боковины буквы (сплошная боковина без полос), мягче тень; проверка обновлений запускается из кнопки-монеты и пишет files/updater.log.",
   "filenum": 71370341,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.7",
+      "version": "4.13.8",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений."
+      "details": "Maestro Client 4.13.8: монета — убран «размаз» боковины буквы (сплошная боковина без полос), мягче тень; проверка обновлений запускается из кнопки-монеты и пишет files/updater.log."
     },
     "stable": {
-      "version": "4.13.7",
+      "version": "4.13.8",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.7: кнопка подключения — объёмная золотая монета с монограммой M, резкая 3D-буква, палитра Maestro во всём интерфейсе и на ТВ, свой канал обновлений."
+      "details": "Maestro Client 4.13.8: монета — убран «размаз» боковины буквы (сплошная боковина без полос), мягче тень; проверка обновлений запускается из кнопки-монеты и пишет files/updater.log."
     }
   }
 }
