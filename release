@@ -2,14 +2,14 @@
   "app": "maestro_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.12.1",
+  "data": "4.13.0",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
   "details": "Maestro Client 4.12.1 (сборка 1000014 от 29.11.2026): вырезан чужой Firebase и Sentry, приложение называется «Маэстро Клиент VPN», иконка и значок трея по новому референсу.",
-  "filenum": 70804686,
+  "filenum": 70931962,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.12.1",
+      "version": "4.13.0",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
       "details": "beta"
     }
