@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.21",
+  "data": "4.13.22",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.21: монета премиум (буква как в логотипе, без засвета), заголовки Playfair, цвета Maestro; обновление ставится из самого приложения.",
-  "filenum": 71488250,
+  "details": "Maestro Client 4.13.22: точка на монете больше не двоится; на ТВ золотое кольцо фокуса, когда кнопка подключения выбрана пультом; обновление ставится из самого приложения.",
+  "filenum": 71537489,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.21",
+      "version": "4.13.22",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.21: монета премиум (буква как в логотипе, без засвета), заголовки Playfair, цвета Maestro; обновление ставится из самого приложения."
+      "details": "Maestro Client 4.13.22: точка на монете больше не двоится; на ТВ золотое кольцо фокуса, когда кнопка подключения выбрана пультом; обновление ставится из самого приложения."
     },
     "stable": {
-      "version": "4.13.21",
+      "version": "4.13.22",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.21: монета премиум (буква как в логотипе, без засвета), заголовки Playfair, цвета Maestro; обновление ставится из самого приложения."
+      "details": "Maestro Client 4.13.22: точка на монете больше не двоится; на ТВ золотое кольцо фокуса, когда кнопка подключения выбрана пультом; обновление ставится из самого приложения."
     }
   }
 }

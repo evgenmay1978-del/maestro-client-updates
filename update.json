@@ -1,8 +1,8 @@
 {
   "app": "Maestro Client",
   "package": "com.maestrovpn.client",
-  "versionName": "4.13.21",
-  "versionCode": 1000036,
+  "versionName": "4.13.22",
+  "versionCode": 1000037,
   "apk": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "notes": "Maestro Client 4.13.21: монета премиум, заголовки Playfair, цвета Maestro."
+  "notes": "Maestro Client 4.13.22: точка не двоится, кольцо фокуса на ТВ."
 }
