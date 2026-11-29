@@ -2,19 +2,19 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.12",
+  "data": "4.13.13",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
   "details": "Maestro Client 4.13.10: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки (не нужно искать файл); надпись «Подключено» и таймер вынесены под монету и стали зелёными; сплошная боковина буквы без полос.",
   "filenum": 71370341,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.12",
+      "version": "4.13.13",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
       "details": "Maestro Client 4.13.10: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки (не нужно искать файл); надпись «Подключено» и таймер вынесены под монету и стали зелёными; сплошная боковина буквы без полос."
     },
     "stable": {
-      "version": "4.13.12",
+      "version": "4.13.13",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
       "details": "Maestro Client 4.13.10: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки (не нужно искать файл); надпись «Подключено» и таймер вынесены под монету и стали зелёными; сплошная боковина буквы без полос."
     }
