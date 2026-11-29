@@ -2,14 +2,14 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.3",
+  "data": "4.13.4",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
   "details": "Maestro Client 4.13.0 (сборка 1000015 от 29.11.2026): кнопка подключения — вращающаяся золотая монета с монограммой M (idle-покачивание, оборот при подключении, доводка после отключения, пульс при соединении), палитра Maestro (золото #E8C877, фон #090603) во всём интерфейсе и на ТВ-экране, золотое кольцо и фон, вырезан чужой Firebase/Sentry.",
-  "filenum": 70825490,
+  "filenum": 71124581,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.3",
+      "version": "4.13.4",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
       "details": "beta"
     }
