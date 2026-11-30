@@ -3,6 +3,6 @@
 Здесь только то, что нужно клиенту для обновления: update.json и APK в релизах.
 Никаких исходников и секретов.
 
-- Текущая версия: 4.13.23 (versionCode 1000038), пакет com.maestrovpn.client.
+- Текущая версия: 4.13.24 (versionCode 1000039), пакет com.maestrovpn.client.
 - APK: https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk
 - Манифест: https://raw.githubusercontent.com/evgenmay1978-del/maestro-client-updates/main/update.json

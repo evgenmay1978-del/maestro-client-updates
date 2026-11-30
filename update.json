@@ -1,8 +1,8 @@
 {
   "app": "Maestro Client",
   "package": "com.maestrovpn.client",
-  "versionName": "4.13.23",
-  "versionCode": 1000038,
+  "versionName": "4.13.24",
+  "versionCode": 1000039,
   "apk": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "notes": "Maestro Client 4.13.23: шрифт Golos, резкая буква, кнопка «ВПН БОТ»."
+  "notes": "Maestro Client 4.13.24: Golos на Compose-экранах, цвета Maestro везде."
 }
