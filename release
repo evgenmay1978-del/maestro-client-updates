@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.26",
+  "data": "4.13.27",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.26: на ТВ кнопку «ВПН БОТ» теперь можно выбрать пультом (цепочка фокуса монета → пинг → ВПН БОТ), QR-диалог закрывается кнопкой; обновление ставится из самого приложения.",
-  "filenum": 71705914,
+  "details": "Maestro Client 4.13.27: кнопка «ВПН БОТ» на ТВ реально нажимается (статическая привязка клика, QR при отсутствии Telegram), золотой значок Telegram на кнопке; обновление ставится из самого приложения.",
+  "filenum": 71711186,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.26",
+      "version": "4.13.27",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.26: на ТВ кнопку «ВПН БОТ» теперь можно выбрать пультом (цепочка фокуса монета → пинг → ВПН БОТ), QR-диалог закрывается кнопкой; обновление ставится из самого приложения."
+      "details": "Maestro Client 4.13.27: кнопка «ВПН БОТ» на ТВ реально нажимается (статическая привязка клика, QR при отсутствии Telegram), золотой значок Telegram на кнопке; обновление ставится из самого приложения."
     },
     "stable": {
-      "version": "4.13.26",
+      "version": "4.13.27",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.26: на ТВ кнопку «ВПН БОТ» теперь можно выбрать пультом (цепочка фокуса монета → пинг → ВПН БОТ), QR-диалог закрывается кнопкой; обновление ставится из самого приложения."
+      "details": "Maestro Client 4.13.27: кнопка «ВПН БОТ» на ТВ реально нажимается (статическая привязка клика, QR при отсутствии Telegram), золотой значок Telegram на кнопке; обновление ставится из самого приложения."
     }
   }
 }

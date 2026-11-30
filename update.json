@@ -1,8 +1,8 @@
 {
   "app": "Maestro Client",
   "package": "com.maestrovpn.client",
-  "versionName": "4.13.26",
-  "versionCode": 1000041,
+  "versionName": "4.13.27",
+  "versionCode": 1000042,
   "apk": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "notes": "Maestro Client 4.13.26: кнопка «ВПН БОТ» выбирается пультом на ТВ."
+  "notes": "Maestro Client 4.13.27: кнопка «ВПН БОТ» на ТВ нажимается, значок Telegram на кнопке."
 }
