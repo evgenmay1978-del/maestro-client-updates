@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.34",
+  "data": "4.13.35",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.34: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки.",
+  "details": "Maestro Client 4.13.35: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки.",
   "filenum": 71719457,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.34",
+      "version": "4.13.35",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.34: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки."
+      "details": "Maestro Client 4.13.35: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки."
     },
     "stable": {
-      "version": "4.13.34",
+      "version": "4.13.35",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.34: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки."
+      "details": "Maestro Client 4.13.35: обновление ставится из самого приложения — скачивание с прогрессом и системный диалог установки, без браузера и ручной установки."
     }
   }
 }
