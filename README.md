@@ -6,3 +6,4 @@
 - APK: https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk
 - Манифест каналов: https://raw.githubusercontent.com/evgenmay1978-del/maestro-client-updates/main/release
 - Релиз: https://github.com/evgenmay1978-del/maestro-client-updates/releases/tag/v4.13.36-1000054
+- Никаких исходников и секретов: здесь размещаются только собранные APK и manifest канала обновлений.
