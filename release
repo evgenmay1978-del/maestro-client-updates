@@ -2,21 +2,21 @@
   "app": "happ_android",
   "ret": 1,
   "msg": "ok",
-  "data": "4.13.36",
+  "data": "4.13.37",
   "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-  "details": "Maestro Client 4.13.36: список серверов автоматически обновляется после импорта подписки через QR или буфер обмена; установка выполняется из приложения.",
-  "filenum": 71719457,
+  "details": "Maestro Client 4.13.37: на TV после импорта подписки по QR список серверов обновляется автоматически (без кнопки «Обновить»).",
+  "filenum": 71639852,
   "apk": {
     "block": [],
     "beta": {
-      "version": "4.13.36",
+      "version": "4.13.37",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.36: список серверов автоматически обновляется после импорта подписки через QR или буфер обмена; установка выполняется из приложения."
+      "details": "Maestro Client 4.13.37: на TV после импорта подписки по QR список серверов обновляется автоматически (без кнопки «Обновить»)."
     },
     "stable": {
-      "version": "4.13.36",
+      "version": "4.13.37",
       "link": "https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk",
-      "details": "Maestro Client 4.13.36: список серверов автоматически обновляется после импорта подписки через QR или буфер обмена; установка выполняется из приложения."
+      "details": "Maestro Client 4.13.37: на TV после импорта подписки по QR список серверов обновляется автоматически (без кнопки «Обновить»)."
     }
   }
 }
