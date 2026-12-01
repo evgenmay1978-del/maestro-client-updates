@@ -1,8 +1,9 @@
 # Maestro Client — канал обновлений
 
-Здесь только то, что нужно клиенту для обновления: update.json и APK в релизах.
+Здесь хранятся APK и active manifest `release`, из которого клиент получает версии каналов stable и beta. `update.json` — legacy-файл; текущий release workflow его не обновляет.
 Никаких исходников и секретов.
 
-- Текущая версия: 4.13.32 (versionCode 1000050), пакет com.maestrovpn.client.
+- Текущая версия каналов stable и beta: 4.13.35 (versionCode 1000053), пакет com.maestrovpn.client.
 - APK: https://github.com/evgenmay1978-del/maestro-client-updates/releases/latest/download/Maestro-Client.apk
-- Манифест: https://raw.githubusercontent.com/evgenmay1978-del/maestro-client-updates/main/update.json
+- Манифест каналов: https://raw.githubusercontent.com/evgenmay1978-del/maestro-client-updates/main/release
+- Релиз: https://github.com/evgenmay1978-del/maestro-client-updates/releases/tag/v4.13.35-1000053
